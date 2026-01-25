@@ -32,7 +32,7 @@ const SignUp = ({setShowForm}) => {
             toast.error("Password should be same");
             return;
         } else{
-            navigate("/dashboard");
+            navigate("/app/dashboard");
         }
         toast.success("Account Created Successfully");
         setShowForm(false);

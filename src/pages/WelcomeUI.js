@@ -1,5 +1,5 @@
 import React from 'react';
-import Navbar from '../components/Navbar';
+import Navbar from '../components/CoreUI/Navbar';
 import Hero from '../components/CoreUI/Hero';
 import Features from '../components/CoreUI/Features';
 import HowItWorks from '../components/CoreUI/HowItWorks';

@@ -1,6 +1,9 @@
-// const express = require('express');
-// const app = express();
+const express = require('express');
+const app = express();
 
-// app.listen(3000, () => {
-//     console.log("Server is started at port 3000");
-// });
+require('dotenv').config();
+const PORT = process.env.PORT || 5000;
+
+app.use(express.json());
+
+require('./config/database').connect();

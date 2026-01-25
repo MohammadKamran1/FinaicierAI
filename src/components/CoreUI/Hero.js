@@ -23,7 +23,7 @@ const Hero = () => {
 
               <p className="text-sm">Please take a tour, No login required</p>
 
-              <NavLink to="/dashboard">
+              <NavLink to="/app/dashboard">
                 <button className="font-semibold border bg-[#163300] text-[#9FE870] animate-bounce 
                 text-lg rounded-full px-4 py-2">Try as Guest</button>
               </NavLink>

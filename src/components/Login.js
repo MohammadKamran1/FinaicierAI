@@ -29,7 +29,7 @@ const Login = ({setShowForm}) => {
         toast.success("User LoggedIn")
         console.log(data);
         setShowForm(false);
-        navigate("/dashboard");
+        navigate("/app/dashboard");
         setFormData({email:"",password:""});
     }
 
